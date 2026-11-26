@@ -1,0 +1,1 @@
+import{exposeLib as o}from"hel-lib-proxy";const e="comps-vue3-novel",t=o(e),r=t.NovelChapterTree,n=t.NovelChapterEditor,a=t.NovelSaveIndicator,v=t.NovelEntityCard,i=t.NovelWritingStats,l=t.App;export{l as App,n as NovelChapterEditor,r as NovelChapterTree,v as NovelEntityCard,a as NovelSaveIndicator,i as NovelWritingStats,t as default,t as dtlib};
