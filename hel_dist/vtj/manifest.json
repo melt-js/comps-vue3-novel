@@ -1,0 +1,17 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3-novel",
+  "version": "2026.12.8-2",
+  "library": "MeltCompsVue3Novel",
+  "assetsLibrary": "MeltCompsVue3NovelMaterial",
+  "components": [
+    "NovelChapterTree",
+    "NovelChapterEditor",
+    "NovelSaveIndicator",
+    "NovelEntityCard",
+    "NovelWritingStats"
+  ],
+  "material": "fc15ce002bd2dc2a/material.js",
+  "hel": "fc15ce002bd2dc2a/hel.js",
+  "umd": "fc15ce002bd2dc2a/umd.js"
+}
